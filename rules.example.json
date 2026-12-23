@@ -1,0 +1,7 @@
+{
+  "rules": [
+    {"pattern": "*.conf", "severity": "HIGH"},
+    {"pattern": "config/*", "severity": "HIGH"},
+    {"pattern": "*.exe", "severity": "HIGH"}
+  ]
+}

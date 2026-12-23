@@ -1,0 +1,28 @@
+
+# SentinelFIM local state and build artifacts
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.sentinel*/
+*.sqlite3
+*.db
+*.db-*
+*.key
+*.jsonl
+
+# Desktop and private demo state
+test_files/
+.sentinel*/
+*.db
+*.db-*
+*.sqlite3
+*.sqlite3-*
+*.key
+*.jsonl
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+build/

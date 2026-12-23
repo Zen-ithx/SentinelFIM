@@ -136,11 +136,13 @@ GitHub Actions is configured to run the test suite on both Windows and Ubuntu.
 
 ## Security considerations
 
-SentinelFIM is an educational security engineering project, not a replacement for production EDR or antivirus software.
+SentinelFIM is an educational security engineering project. It detects changes to monitored files but does not prevent unauthorized access or modification.
 
 Baseline authentication detects tampering provided the authentication key remains protected. Filesystem notifications are best-effort, and local security logs are not tamper-proof. Periodic reconciliation helps address missed notifications.
 
 Only monitor directories you are authorized to access. Local baselines, authentication keys, private test files, and event logs are excluded from version control.
+
+Honestly, if you see a random repo from a student and want to use it as your security system without any deeper research then what the heck are ya doin.
 
 ## Tech stack
 
